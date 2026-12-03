@@ -73,7 +73,7 @@ const PROJECTS_DATA = [
     category: "exe",
     role: "Fullstack Developer & App Pentester",
     techStack: ["Python", "Flask", "pywebview", "Nuitka", "SQLite", "Chart.js", "Batch Files"],
-    githubUrl: "NDA",
+    githubUrl: "https://github.com/230055Fawwaz/capital-hub-releases",
     featured: true,
     thumbnail: "", // Masukkan path thumbnail kartu di sini, misal: "assets/images/projects/capitalhub-thumb.png"
     screenshots: [
